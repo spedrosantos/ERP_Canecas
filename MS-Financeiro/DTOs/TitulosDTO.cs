@@ -42,7 +42,7 @@ public class ListarTitulosDTO : FiltroTitulosDTO
 
 public class RegistrarBaixaDTO
 {
-    [Range(typeof(decimal), "0.01", "99999999999999999.99")]
+    [Range(typeof(decimal), "0.01", "99999999999999999.99", ParseLimitsInInvariantCulture = true)]
     public decimal Valor { get; set; }
 
     [Required, RegularExpression(Baixa.PadraoFormaPagamento)]
